@@ -1,0 +1,6 @@
+# first files to ignore
+build/
+.cache/
+*.o
+*.a
+*.so
